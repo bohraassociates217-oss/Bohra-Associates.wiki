@@ -49,4 +49,4 @@ Wide choice of RERA-registered projects across Ravet and Kiwale
 Dedicated team for site visits, loans and documentation
 Start Your Ravet Home Search Today
 The right pocket, the right project and the right price all come together when you work with the [top property seller in Ravet](https://share.google/74YokBeZy7WE0InFJ). Book your Ravet site visits with us and see the best options in a single day.
-<img width="1200" height="1500" alt="commercial property in ravet" src="https://github.com/user-attachments/assets/5f51a449-7b7e-4c8b-89d6-e741f746fa35" />
+<img width="1200" height="1500" alt="commercial property in ravet" src="https://github.com/user-attachments/assets/1f398623-80f9-4403-b14b-338f9b67b57d" />
